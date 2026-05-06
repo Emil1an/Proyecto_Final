@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "972067910396",
+    "project_id": "cocina-3d1bb",
+    "storage_bucket": "cocina-3d1bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972067910396:android:f6eb893ff00d43128c1d79",
+        "android_client_info": {
+          "package_name": "com.example.cocina"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnBXptjiO-ExmtPPwPfOUeSdc35nZicx0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
